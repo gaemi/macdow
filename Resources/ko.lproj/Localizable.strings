@@ -1,0 +1,54 @@
+/* macdow interface text: Korean. The key is the English text used in the source. */
+
+"macdow Permissions" = "macdow 권한";
+"macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security." = "macdow가 창을 전환하려면 아래 권한이 필요합니다. 권한은 시스템 설정 › 개인정보 보호 및 보안에서 언제든 바꿀 수 있습니다.";
+"Accessibility (required)" = "손쉬운 사용 (필수)";
+"Lists other apps' windows and brings the chosen one forward." = "다른 앱의 창 목록을 읽고, 선택한 창을 앞으로 가져옵니다.";
+"Screen Recording (optional)" = "화면 기록 (선택)";
+"Shows window previews. Without it, app icons are shown instead." = "창 미리보기 이미지를 보여줍니다. 없으면 앱 아이콘으로 표시됩니다.";
+"Open Settings" = "설정 열기";
+"● Granted" = "● 허용됨";
+"● Not granted" = "● 허용되지 않음";
+"macdow Settings" = "macdow 설정";
+"Show" = "표시";
+"Show at the end" = "맨 끝에 표시";
+"Hide" = "숨기기";
+"Shortcuts" = "단축키";
+"Hold key" = "누르고 있을 키";
+"Switch windows" = "모든 창 전환";
+"backward" = "반대 방향";
+"Switch within the app" = "현재 앱의 창 전환";
+"Appearance" = "모양";
+"Size" = "크기";
+"Small" = "작게";
+"Medium" = "보통";
+"Large" = "크게";
+"Theme" = "테마";
+"System" = "시스템";
+"Light" = "라이트";
+"Dark" = "다크";
+"Show on" = "표시할 화면";
+"Active screen" = "활성 화면";
+"Screen with the pointer" = "마우스가 있는 화면";
+"Screen with the menu bar" = "메뉴 막대가 있는 화면";
+"Display delay" = "표시 지연";
+"Pointer" = "마우스";
+"Select the window under the pointer" = "마우스를 올린 창 선택";
+"What to list" = "표시할 항목";
+"Minimized windows" = "최소화된 창";
+"Windows of hidden apps" = "가려진 앱의 창";
+"Full-screen windows" = "전체 화면 창";
+"Apps without windows" = "창이 없는 앱";
+"General" = "일반";
+"Show icon in the menu bar" = "메뉴 막대에 아이콘 표시";
+"Start at login" = "로그인 시 시작";
+"While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app" = "전환 창이 떠 있는 동안: ← → ↑ ↓ 이동 · Esc 취소 · W 창 닫기 · M 최소화 · F 전체 화면 · H 앱 가리기 · Q 앱 종료";
+"Settings…" = "설정…";
+"Permissions…" = "권한 확인…";
+"Quit macdow" = "macdow 종료";
+"Hidden" = "가려짐";
+"Minimized" = "최소화됨";
+"Full screen" = "전체 화면";
+
+/* A label in front of a control, such as "Size:". %@ is the label. */
+"%@:" = "%@:";

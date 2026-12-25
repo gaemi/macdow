@@ -1,0 +1,15 @@
+name: Idea
+description: Something macdow could do, or do differently
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like
+      description: Describe the situation it would help in. If Windows does it in its Alt+Tab, say how.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead

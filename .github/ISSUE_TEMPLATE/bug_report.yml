@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which app's window was involved? Was it minimized, full screen, on another Space or on another display?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: macdow version
+      description: Shown at the bottom of the settings window. Say also whether it is a download or built from source.
+      placeholder: 1.0.0 (12), download
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: macOS 27.2, MacBook Pro M1 Pro, one external display
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Optional, and often what makes a bug fixable. Quit macdow, then run it from Terminal and reproduce the problem:
+        `/Applications/macdow.app/Contents/MacOS/macdow --verbose`
+        A verbose log contains app names and window titles. Read it and remove anything private before pasting.
+      render: text

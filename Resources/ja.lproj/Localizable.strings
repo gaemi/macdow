@@ -1,0 +1,54 @@
+/* macdow interface text: Japanese. The key is the English text used in the source. */
+
+"macdow Permissions" = "macdowのアクセス権";
+"macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security." = "macdowがウインドウを切り替えるには、以下のアクセス権が必要です。アクセス権は「システム設定」›「プライバシーとセキュリティ」でいつでも変更できます。";
+"Accessibility (required)" = "アクセシビリティ（必須）";
+"Lists other apps' windows and brings the chosen one forward." = "ほかのアプリのウインドウを一覧にし、選んだウインドウを前面に出します。";
+"Screen Recording (optional)" = "画面収録（任意）";
+"Shows window previews. Without it, app icons are shown instead." = "ウインドウのプレビューを表示します。許可しない場合はアプリのアイコンを表示します。";
+"Open Settings" = "設定を開く";
+"● Granted" = "● 許可済み";
+"● Not granted" = "● 未許可";
+"macdow Settings" = "macdowの設定";
+"Show" = "表示";
+"Show at the end" = "最後に表示";
+"Hide" = "非表示";
+"Shortcuts" = "ショートカット";
+"Hold key" = "押したままにするキー";
+"Switch windows" = "ウインドウを切り替える";
+"backward" = "逆方向";
+"Switch within the app" = "アプリ内で切り替える";
+"Appearance" = "外観";
+"Size" = "サイズ";
+"Small" = "小";
+"Medium" = "中";
+"Large" = "大";
+"Theme" = "テーマ";
+"System" = "システム";
+"Light" = "ライト";
+"Dark" = "ダーク";
+"Show on" = "表示するディスプレイ";
+"Active screen" = "アクティブなディスプレイ";
+"Screen with the pointer" = "ポインタのあるディスプレイ";
+"Screen with the menu bar" = "メニューバーのあるディスプレイ";
+"Display delay" = "表示までの遅延";
+"Pointer" = "ポインタ";
+"Select the window under the pointer" = "ポインタを重ねたウインドウを選択";
+"What to list" = "一覧に表示する項目";
+"Minimized windows" = "最小化したウインドウ";
+"Windows of hidden apps" = "非表示のアプリのウインドウ";
+"Full-screen windows" = "フルスクリーンのウインドウ";
+"Apps without windows" = "ウインドウのないアプリ";
+"General" = "一般";
+"Show icon in the menu bar" = "メニューバーにアイコンを表示";
+"Start at login" = "ログイン時に起動";
+"While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app" = "スイッチャーの表示中：← → ↑ ↓ 移動 · Esc キャンセル · W 閉じる · M 最小化 · F フルスクリーン · H アプリを非表示 · Q アプリを終了";
+"Settings…" = "設定…";
+"Permissions…" = "アクセス権…";
+"Quit macdow" = "macdowを終了";
+"Hidden" = "非表示";
+"Minimized" = "最小化";
+"Full screen" = "フルスクリーン";
+
+/* A label in front of a control, such as "Size:". %@ is the label. */
+"%@:" = "%@：";

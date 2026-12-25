@@ -1,0 +1,54 @@
+/* macdow interface text: English. The key is the English text used in the source. */
+
+"macdow Permissions" = "macdow Permissions";
+"macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security." = "macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security.";
+"Accessibility (required)" = "Accessibility (required)";
+"Lists other apps' windows and brings the chosen one forward." = "Lists other apps' windows and brings the chosen one forward.";
+"Screen Recording (optional)" = "Screen Recording (optional)";
+"Shows window previews. Without it, app icons are shown instead." = "Shows window previews. Without it, app icons are shown instead.";
+"Open Settings" = "Open Settings";
+"● Granted" = "● Granted";
+"● Not granted" = "● Not granted";
+"macdow Settings" = "macdow Settings";
+"Show" = "Show";
+"Show at the end" = "Show at the end";
+"Hide" = "Hide";
+"Shortcuts" = "Shortcuts";
+"Hold key" = "Hold key";
+"Switch windows" = "Switch windows";
+"backward" = "backward";
+"Switch within the app" = "Switch within the app";
+"Appearance" = "Appearance";
+"Size" = "Size";
+"Small" = "Small";
+"Medium" = "Medium";
+"Large" = "Large";
+"Theme" = "Theme";
+"System" = "System";
+"Light" = "Light";
+"Dark" = "Dark";
+"Show on" = "Show on";
+"Active screen" = "Active screen";
+"Screen with the pointer" = "Screen with the pointer";
+"Screen with the menu bar" = "Screen with the menu bar";
+"Display delay" = "Display delay";
+"Pointer" = "Pointer";
+"Select the window under the pointer" = "Select the window under the pointer";
+"What to list" = "What to list";
+"Minimized windows" = "Minimized windows";
+"Windows of hidden apps" = "Windows of hidden apps";
+"Full-screen windows" = "Full-screen windows";
+"Apps without windows" = "Apps without windows";
+"General" = "General";
+"Show icon in the menu bar" = "Show icon in the menu bar";
+"Start at login" = "Start at login";
+"While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app" = "While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app";
+"Settings…" = "Settings…";
+"Permissions…" = "Permissions…";
+"Quit macdow" = "Quit macdow";
+"Hidden" = "Hidden";
+"Minimized" = "Minimized";
+"Full screen" = "Full screen";
+
+/* A label in front of a control, such as "Size:". %@ is the label. */
+"%@:" = "%@:";

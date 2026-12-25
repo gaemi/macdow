@@ -1,0 +1,54 @@
+/* macdow interface text: German. The key is the English text used in the source. */
+
+"macdow Permissions" = "macdow-Berechtigungen";
+"macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security." = "macdow benötigt die folgenden Berechtigungen, um zwischen Fenstern zu wechseln. Du kannst sie jederzeit unter „Systemeinstellungen“ › „Datenschutz & Sicherheit“ ändern.";
+"Accessibility (required)" = "Bedienungshilfen (erforderlich)";
+"Lists other apps' windows and brings the chosen one forward." = "Listet die Fenster anderer Apps auf und holt das gewählte Fenster nach vorne.";
+"Screen Recording (optional)" = "Bildschirmaufnahme (optional)";
+"Shows window previews. Without it, app icons are shown instead." = "Zeigt Fenstervorschauen. Ohne diese Berechtigung werden App-Symbole angezeigt.";
+"Open Settings" = "Einstellungen öffnen";
+"● Granted" = "● Erlaubt";
+"● Not granted" = "● Nicht erlaubt";
+"macdow Settings" = "macdow-Einstellungen";
+"Show" = "Anzeigen";
+"Show at the end" = "Am Ende anzeigen";
+"Hide" = "Ausblenden";
+"Shortcuts" = "Kurzbefehle";
+"Hold key" = "Haltetaste";
+"Switch windows" = "Fenster wechseln";
+"backward" = "rückwärts";
+"Switch within the app" = "Innerhalb der App wechseln";
+"Appearance" = "Erscheinungsbild";
+"Size" = "Größe";
+"Small" = "Klein";
+"Medium" = "Mittel";
+"Large" = "Groß";
+"Theme" = "Design";
+"System" = "System";
+"Light" = "Hell";
+"Dark" = "Dunkel";
+"Show on" = "Anzeigen auf";
+"Active screen" = "Aktiver Bildschirm";
+"Screen with the pointer" = "Bildschirm mit dem Zeiger";
+"Screen with the menu bar" = "Bildschirm mit der Menüleiste";
+"Display delay" = "Anzeigeverzögerung";
+"Pointer" = "Zeiger";
+"Select the window under the pointer" = "Fenster unter dem Zeiger auswählen";
+"What to list" = "Aufgelistete Einträge";
+"Minimized windows" = "Minimierte Fenster";
+"Windows of hidden apps" = "Fenster ausgeblendeter Apps";
+"Full-screen windows" = "Vollbildfenster";
+"Apps without windows" = "Apps ohne Fenster";
+"General" = "Allgemein";
+"Show icon in the menu bar" = "Symbol in der Menüleiste anzeigen";
+"Start at login" = "Bei der Anmeldung starten";
+"While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app" = "Solange der Umschalter geöffnet ist: ← → ↑ ↓ bewegen · Esc abbrechen · W schließen · M minimieren · F Vollbild · H App ausblenden · Q App beenden";
+"Settings…" = "Einstellungen …";
+"Permissions…" = "Berechtigungen …";
+"Quit macdow" = "macdow beenden";
+"Hidden" = "Ausgeblendet";
+"Minimized" = "Minimiert";
+"Full screen" = "Vollbild";
+
+/* A label in front of a control, such as "Size:". %@ is the label. */
+"%@:" = "%@:";

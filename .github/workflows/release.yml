@@ -1,0 +1,59 @@
+name: Release
+
+# Pushing a tag like v1.2.3 builds that commit and publishes it as a GitHub release.
+# scripts/release.sh creates the tag.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: write # to create the release
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # the build number is the commit count
+
+      - name: Check the tag against the tree
+        run: scripts/release.sh --check "$GITHUB_REF_NAME"
+
+      - name: Toolchain
+        run: |
+          sw_vers
+          xcodebuild -version
+          swift --version
+
+      - name: Test
+        run: scripts/test.sh
+
+      # Ad-hoc signed: there is no Developer ID behind this project, so the build is not notarized.
+      - name: Build and package
+        run: MACDOW_SIGN_IDENTITY=- scripts/build-app.sh --zip
+
+      - name: Check the bundle
+        run: |
+          codesign --verify --strict --verbose=2 build/macdow.app
+          (cd build && shasum -a 256 -c macdow-*.zip.sha256)
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=${GITHUB_REF_NAME#v}
+          scripts/release.sh --notes "$version" > build/notes.md
+          gh release create "$GITHUB_REF_NAME" \
+            --verify-tag \
+            --title "macdow $version" \
+            --notes-file build/notes.md \
+            "build/macdow-$version.zip" "build/macdow-$version.zip.sha256"

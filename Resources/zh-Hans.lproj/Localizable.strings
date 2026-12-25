@@ -1,0 +1,54 @@
+/* macdow interface text: Simplified Chinese. The key is the English text used in the source. */
+
+"macdow Permissions" = "macdow 权限";
+"macdow needs the permissions below to switch windows. You can change them at any time in System Settings › Privacy & Security." = "macdow 需要以下权限才能切换窗口。你可以随时在“系统设置”›“隐私与安全性”中更改这些权限。";
+"Accessibility (required)" = "辅助功能（必需）";
+"Lists other apps' windows and brings the chosen one forward." = "列出其他 App 的窗口，并将所选窗口置于最前。";
+"Screen Recording (optional)" = "屏幕录制（可选）";
+"Shows window previews. Without it, app icons are shown instead." = "显示窗口预览。未授权时改为显示 App 图标。";
+"Open Settings" = "打开设置";
+"● Granted" = "● 已授权";
+"● Not granted" = "● 未授权";
+"macdow Settings" = "macdow 设置";
+"Show" = "显示";
+"Show at the end" = "显示在末尾";
+"Hide" = "隐藏";
+"Shortcuts" = "快捷键";
+"Hold key" = "按住的按键";
+"Switch windows" = "切换窗口";
+"backward" = "反向";
+"Switch within the app" = "在当前 App 内切换";
+"Appearance" = "外观";
+"Size" = "大小";
+"Small" = "小";
+"Medium" = "中";
+"Large" = "大";
+"Theme" = "主题";
+"System" = "跟随系统";
+"Light" = "浅色";
+"Dark" = "深色";
+"Show on" = "显示在";
+"Active screen" = "活跃屏幕";
+"Screen with the pointer" = "指针所在的屏幕";
+"Screen with the menu bar" = "菜单栏所在的屏幕";
+"Display delay" = "显示延迟";
+"Pointer" = "指针";
+"Select the window under the pointer" = "选中指针下方的窗口";
+"What to list" = "列出的项目";
+"Minimized windows" = "已最小化的窗口";
+"Windows of hidden apps" = "已隐藏 App 的窗口";
+"Full-screen windows" = "全屏窗口";
+"Apps without windows" = "没有窗口的 App";
+"General" = "通用";
+"Show icon in the menu bar" = "在菜单栏中显示图标";
+"Start at login" = "登录时启动";
+"While the switcher is open: ← → ↑ ↓ move · Esc cancel · W close · M minimize · F full screen · H hide app · Q quit app" = "切换器打开时：← → ↑ ↓ 移动 · Esc 取消 · W 关闭 · M 最小化 · F 全屏 · H 隐藏 App · Q 退出 App";
+"Settings…" = "设置…";
+"Permissions…" = "权限…";
+"Quit macdow" = "退出 macdow";
+"Hidden" = "已隐藏";
+"Minimized" = "已最小化";
+"Full screen" = "全屏";
+
+/* A label in front of a control, such as "Size:". %@ is the label. */
+"%@:" = "%@：";
