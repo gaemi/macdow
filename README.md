@@ -241,6 +241,7 @@ Checked on macOS 27.2 on one Mac (M1 Pro) with its built-in display, mostly with
 - A second launch in three cases: the first instance answers, disappears without answering, or is alive but does not answer.
 - The system's `⌘ + Tab` being turned back on by something else is undone when the next app quits.
 - The settings window in all eight languages and the permissions window in three, for text that is cut off or does not fit.
+- The download that the CI workflow builds (Xcode 26.6, macOS 26 SDK) starts on macOS 27.2, lists windows and shows the switcher. On macOS 26 itself only the unit tests have run.
 - Checked on an earlier build and not repeated since: `H` / `Q`, unhiding a hidden app, scrolling with 26 windows, repair of `⌘ + Tab` after a forced kill.
 
 Not checked: two or more displays at once, the download being opened on another Mac, macOS 14 to 26 (including the blur material used there in place of glass), secure input (a password field in focus), start at login, the real relaunch macOS performs after Screen Recording is granted, games and slideshows above the ordinary window level, the Medium and Large sizes on screen, and the wording of the translations other than Korean.
