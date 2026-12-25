@@ -120,7 +120,7 @@ Menu bar icon › Settings…. If the icon is hidden, opening macdow again shows
 
 The interface is in English, Korean (한국어), Japanese (日本語), Simplified Chinese (简体中文), Traditional Chinese (繁體中文), German (Deutsch), French (Français) and Spanish (Español). macdow follows the system language and falls back to English; a different language for macdow alone can be chosen in System Settings › General › Language & Region › Applications.
 
-The English and Korean text was written by someone who uses macOS in those languages. The others were translated without a native speaker reviewing them, so corrections are welcome, as are new languages: see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
+English is the source text, and Korean is the language macdow is used in every day by its author. The other translations were made without a native speaker reviewing them, so corrections are welcome, as are new languages: see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
 
 ## Design
 

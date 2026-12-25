@@ -122,7 +122,7 @@ scripts/setup-signing.sh --remove    # 删除本机的签名身份
 
 界面提供英语、韩语（한국어）、日语（日本語）、简体中文、繁体中文（繁體中文）、德语（Deutsch）、法语（Français）和西班牙语（Español）。macdow 跟随系统语言，没有对应语言时回退到英语；如果只想让 macdow 使用另一种语言，可以在系统设置 › 通用 › 语言与地区 › 应用程序中选择。
 
-英语和韩语的文本，是由平时就用这两种语言使用 macOS 的人写的。其他语言的翻译没有经过母语者审校，欢迎指正，也欢迎添加新的语言：参见 [CONTRIBUTING.md](CONTRIBUTING.md#translations)（英文）。
+英语是原文，韩语是作者日常使用的语言。其他语言的翻译没有经过母语者审校，欢迎指正，也欢迎添加新的语言：参见 [CONTRIBUTING.md](CONTRIBUTING.md#translations)（英文）。
 
 ## 设计
 

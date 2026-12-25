@@ -42,7 +42,7 @@ To add a language:
 3. Run `scripts/test.sh`. It fails if a table is missing a key, has one the source no longer uses, or drops a placeholder.
 4. Look at it: `scripts/build-app.sh`, then `build/macdow.app/Contents/MacOS/macdow --hold option --show settings -AppleLanguages '(<language>)'`, and the same with `--show permissions`.
 
-Corrections to the existing translations are just as welcome. Only the English and Korean text was written by someone who uses macOS in that language.
+Corrections to the existing translations are just as welcome. Apart from Korean, none has been reviewed by a native speaker.
 
 When you add or change text in the source, wrap it in `L("…")` and add the line to every table. The English table repeats the key.
 
