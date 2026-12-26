@@ -66,6 +66,8 @@ To release:
 
 Pushing the tag starts [the release workflow](.github/workflows/release.yml), which checks that the tag, the version and the changelog agree, runs the tests, builds the app and publishes `macdow-<version>.zip` with its checksum and that version's changelog section as the release notes. Every push and pull request runs [the same build](.github/workflows/ci.yml) without publishing.
 
+Both workflows run on GitHub's `macos-26` runner. When that runner is not picking jobs up, `scripts/local-runner.sh` lends the repository this Mac instead: while it runs, pushes to `main` and version tags build here, one single-use runner per job, and pull requests still go to GitHub. A build made that way uses whatever toolchain this Mac has, so say so in the release notes if a release was built locally.
+
 Release builds are signed ad hoc. With a Developer ID, `MACDOW_SIGN_IDENTITY` in `scripts/build-app.sh` is the place to plug it in; notarization would be a further step in the workflow.
 
 ## Licence

@@ -15,7 +15,9 @@ concurrency:
 jobs:
   build:
     name: Test and build
-    runs-on: macos-26
+    # GitHub's runner, unless scripts/local-runner.sh is lending this repository a Mac.
+    # Pull requests always get GitHub's.
+    runs-on: ${{ (github.event_name != 'pull_request' && vars.MACOS_RUNNER) || 'macos-26' }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -25,7 +27,8 @@ jobs:
       - name: Toolchain
         run: |
           sw_vers
-          xcodebuild -version
+          xcodebuild -version || xcode-select -p # no Xcode on a Mac with only the Command Line Tools
+          xcrun --show-sdk-version
           swift --version
 
       - name: Test

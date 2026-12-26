@@ -16,7 +16,8 @@ concurrency:
 jobs:
   release:
     name: Build and publish
-    runs-on: macos-26
+    # GitHub's runner, unless scripts/local-runner.sh is lending this repository a Mac.
+    runs-on: ${{ vars.MACOS_RUNNER || 'macos-26' }}
     timeout-minutes: 20
     permissions:
       contents: write # to create the release
@@ -31,7 +32,8 @@ jobs:
       - name: Toolchain
         run: |
           sw_vers
-          xcodebuild -version
+          xcodebuild -version || xcode-select -p # no Xcode on a Mac with only the Command Line Tools
+          xcrun --show-sdk-version
           swift --version
 
       - name: Test
